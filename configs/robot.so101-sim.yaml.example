@@ -1,0 +1,28 @@
+# Simulated SO101 for scripts/so101_sim.py. Always offline: the Router URL and token are never used.
+router_url: ws://127.0.0.1:9
+token: unused-offline
+institution: offline
+robot_type: so101
+track: 1
+instruction: Put the blue cube in the green box.
+scene: simulated table with a blue cube and a green box
+evaluator: simulation
+policy_server_url: ws://127.0.0.1:8000
+control_hz: 30
+image_width: 640
+image_height: 480
+cameras:
+  head_image: simulated-head
+  left_image: simulated-wrist
+adapter_config:
+  # Marks this config as simulated; scripts/so101_sim.py refuses any other port.
+  port: simulated
+  robot_id: simulated
+  # The simulated arm's joint limits in degrees. Do not copy them to a real arm.
+  joint_low: [-110, -100, -96.8, -95, -157.2]
+  joint_high: [110, 100, 96.8, 95, 162.7]
+recording: true
+skip_upload: true
+evaluation_dir: eval_runs_sim
+max_trial_steps: 800
+test: false

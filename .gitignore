@@ -6,5 +6,6 @@ dist/
 *.egg-info/
 configs/*.yaml
 eval_runs/
+eval_runs_sim/
 eval_review_cache/
 local/

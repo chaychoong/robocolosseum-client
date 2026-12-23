@@ -5,6 +5,7 @@ All notable changes are listed here. See `VERSIONING.md` for the versioning rule
 ## Unreleased
 
 - `uv.lock` includes the `gui` and `earth-rover` extras, and the GUI review test is skipped when `gui` is not installed.
+- SO101: `scripts/so101_sim.py` runs offline evals on a simulated arm.
 
 ## v1.0.1 — 2026-12-17
 
