@@ -67,6 +67,7 @@ def test_closed_evaluation_is_unchanged(review):
 
 def test_main_gui_uses_existing_review_save(review, monkeypatch):
     import ast
+    pytest.importorskip('fastapi', reason='The GUI is an optional extra')
     from fastapi import HTTPException
     path = Path(__file__).parents[1] / 'scripts/eval_gui.py'
     node = next(n for n in ast.parse(path.read_text(encoding='utf-8')).body

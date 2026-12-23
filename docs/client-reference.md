@@ -209,7 +209,7 @@ to select a compatible action space and validate every action chunk dimension.
 ## Evaluation mode (default)
 
 ```bash
-uv sync --extra dev
+uv sync --extra dev --extra gui
 # Install ffmpeg on the robot workstation before recording.
 uv run colosseum-robot configs/robot.yaml
 ```
